@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siap Studio</title>
+<meta name="claude:search" content="The one-page website of Siap Studio, a software studio in Malaysia that builds mobile apps, AI chatbots, landing pages and legacy web fixes, and also designs and films for a dessert brand. Visitors read the services, study a demo app case study, browse posters and short videos, and get in touch by WhatsApp or email. Light editorial layout with oversized type and real app screenshots in phone frames. A studio website, agency landing page or developer portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fffdf9;--ink:#2a1d17;--mute:#6b5649;--line:#eadfd2;--soft:#f8f2ea;--g:#b8492f;--g3:#8f3722;--lime:#b8492f;--pink:#ff4f9a}
+:root{--hb:#f3ebe0;--hi:#2a1d17;--hm:#6b5649;--acc:#b8492f;--acci:#fff;--hl:#b8492f;--glow:rgba(184,73,47,.14);--line2:rgba(42,29,23,.14);--vis:#e7d6c1;--rb:#efe5d8;--cb:#b8492f;--ci:#fff8f1}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before{animation:none!important;transition:none!important}}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-stretch:112%;font-weight:800;line-height:1.02;letter-spacing:-.02em;margin:0}
+h2{font-size:clamp(34px,5.6vw,64px)}
+h3{font-size:22px;font-stretch:105%;font-weight:700;letter-spacing:-.01em;line-height:1.15}
+p{margin:0}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:6px}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,44px)}
+section{padding:clamp(72px,10vw,128px) 0}
+.kick{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--mute);margin-bottom:20px}
+.kick::before{content:"";width:28px;height:2px;background:currentColor}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{transition:transform .15s}.btn:hover svg{transform:translateX(3px)}
+
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--g) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff}
+.nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.logo{font:800 19px Archivo,sans-serif;font-stretch:115%;text-decoration:none;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--lime);color:var(--g);display:grid;place-items:center;font-style:normal;font-size:14px}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-size:15px;color:#e1e6ff;padding:20px 0}
+.nav ul a:hover{color:#fff}
+.nav .cta{background:var(--lime);color:var(--g);min-height:44px;padding:0 18px;font-size:15px;white-space:nowrap}
+@media(max-width:820px){.nav ul{display:none}}
+
+.hero{background:var(--g);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -38% 40%;height:80%;background:radial-gradient(closest-side,rgba(255,201,60,.2),transparent);pointer-events:none}
+.hg{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding:clamp(48px,7vw,92px) clamp(18px,4vw,44px) clamp(56px,8vw,104px);position:relative;z-index:1}
+.avail{display:inline-flex;align-items:center;gap:10px;font-size:14.5px;color:#e1e6ff;margin-bottom:26px}
+.avail b{flex:none;width:9px;height:9px;border-radius:50%;background:var(--lime);animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,201,60,.7)}70%{box-shadow:0 0 0 10px rgba(255,201,60,0)}100%{box-shadow:0 0 0 0 rgba(255,201,60,0)}}
+.hero h1{font-size:clamp(42px,6.3vw,82px);font-stretch:118%;letter-spacing:-.035em;line-height:.96}
+.hero h1 span{color:var(--lime)}
+.intro{font-size:clamp(17px,1.6vw,19.5px);color:#e1e6ff;max-width:50ch;margin:28px 0 36px;line-height:1.55}
+.intro strong{color:#fff;font-weight:600}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.b-lime{background:var(--lime);color:var(--g)}
+.b-line{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4)}
+.b-line:hover{box-shadow:inset 0 0 0 1.5px #fff}
+.proof{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:clamp(24px,4.5vw,56px);margin-top:56px;padding-top:26px;border-top:1px solid rgba(255,255,255,.18)}
+.proof div{font-size:14px;color:#c5cefc;line-height:1.35;max-width:17ch}
+.proof b{display:block;white-space:nowrap;font:800 clamp(28px,3.4vw,40px)/1 Archivo,sans-serif;font-stretch:115%;color:#fff;margin-bottom:6px}
+
+.phones{position:relative;height:clamp(440px,48vw,580px)}
+.ph{position:absolute;width:clamp(190px,20vw,248px);background:#0a0f0e;border-radius:38px;padding:9px;box-shadow:0 40px 80px -20px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.06)}
+.ph img{display:block;width:100%;height:auto;border-radius:30px}
+.ph::before{content:"";position:absolute;top:17px;left:50%;transform:translateX(-50%);width:30%;height:15px;border-radius:10px;background:#0a0f0e}
+.ph.a{left:4%;top:8%;transform:rotate(-7deg)}
+.ph.b{right:4%;top:0;transform:rotate(5deg);z-index:2}
+.nt{position:absolute;z-index:3;background:#fff;color:#0c1412;font-size:13.5px;line-height:1.35;border-radius:14px;padding:11px 14px;box-shadow:0 16px 36px -10px rgba(0,0,0,.45);max-width:220px}
+.nt b{display:block;font-size:14px}
+.nt1{left:0;bottom:12%}.nt2{right:0;bottom:2%}
+.nt i{display:inline-block;background:var(--lime);color:var(--g);font-style:normal;font-weight:700;font-size:11.5px;border-radius:6px;padding:2px 7px;margin-bottom:6px}
+@media(max-width:900px){.hg{grid-template-columns:minmax(0,1fr)}.phones{height:500px;max-width:520px;width:100%;margin:0 auto}}
+@media(max-width:520px){.proof{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.proof div{font-size:12.5px}.ph{width:min(50vw,205px)}.phones{height:450px}.nt{font-size:12.5px;max-width:170px}.nt1{display:none}.proof b{font-size:26px}}
+
+.svc-g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px)}
+.lead{color:var(--mute);font-size:18px;margin-top:22px;max-width:36ch}
+.svc-head{position:sticky;top:110px;align-self:start}
+.rows{border-top:1.5px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 32px;padding:26px 0;border-bottom:1px solid var(--line)}
+.row p{color:var(--mute);max-width:56ch}
+.row .tg{grid-column:2;grid-row:1/3;font-size:13.5px;color:var(--mute);text-align:right;padding-top:4px;max-width:20ch}
+.row .tg b{display:block;color:var(--ink);font-weight:600}
+@media(max-width:860px){.svc-g{grid-template-columns:minmax(0,1fr)}.svc-head{position:static}}
+@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr)}.row .tg{grid-column:1;grid-row:auto;text-align:left;max-width:none}.row .tg b{display:inline;margin-right:6px}}
+
+.work{background:var(--soft)}
+.work-top{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.work-top p{color:var(--mute);max-width:44ch}
+.case{background:var(--bg);border-radius:28px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.case-txt{padding:clamp(26px,4vw,52px);display:flex;flex-direction:column;gap:22px}
+.case-txt h3{font-size:clamp(30px,3.6vw,44px);font-stretch:112%;font-weight:800;line-height:1.05}
+.case-txt h3 small{display:block;font:600 14px Inter,sans-serif;color:var(--mute);letter-spacing:0;margin-bottom:10px}
+.case-txt>p{color:var(--mute);font-size:17px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;padding:22px 0;margin:0;border-block:1px solid var(--line)}
+.facts dt{font-size:13px;color:var(--mute);margin-bottom:2px}
+.facts dd{margin:0;font-weight:500;font-size:15px}
+.links{display:flex;gap:24px;flex-wrap:wrap;margin-top:auto}
+.lnk{font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:8px;border-bottom:2px solid var(--lime);padding:8px 0}
+.lnk:hover{border-color:var(--ink)}
+.case-vis{background:var(--g);position:relative;min-height:540px;display:flex;justify-content:center;align-items:center;gap:14px;padding:48px 20px;overflow:hidden}
+.case-vis .ph{position:relative;width:min(31%,190px);border-radius:28px;padding:6px}
+.case-vis .ph img{border-radius:23px}
+.case-vis .ph::before{top:12px;height:10px}
+.case-vis .ph:nth-child(2){transform:translateY(-26px)}
+.case-vis .ph:nth-child(1),.case-vis .ph:nth-child(3){transform:translateY(22px)}
+.cap{position:absolute;left:22px;bottom:18px;color:#c5cefc;font-size:13px}
+.side{margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;background:var(--bg);border-radius:22px;padding:24px clamp(22px,3vw,36px)}
+.side p{color:var(--mute);margin-top:6px}
+.soon{font-size:13px;font-weight:600;background:var(--lime);color:var(--g);border-radius:999px;padding:6px 14px;white-space:nowrap}
+@media(max-width:900px){.case{grid-template-columns:minmax(0,1fr)}.case-vis{min-height:400px;order:-1}}
+@media(max-width:560px){.side{grid-template-columns:minmax(0,1fr)}.side .soon{justify-self:start}.facts{grid-template-columns:minmax(0,1fr)}}
+
+.rec{background:var(--g3);color:#fff}
+.rec .kick{color:#b0bbf7}
+.rec-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px)}
+.rec h2{max-width:14ch}
+.big{font-size:clamp(19px,2vw,22px);line-height:1.5;color:#e1e6ff;margin-top:26px}
+.big b{color:var(--lime);font-weight:600}
+.tools{margin-top:36px;font-size:14.5px;color:#b0bbf7;line-height:1.9}
+.tools b{color:#fff;font-weight:600;display:block;margin-bottom:4px}
+.tl{list-style:none;margin:0;padding:0}
+.tl>li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px;padding:26px 0;border-top:1px solid rgba(255,255,255,.14)}
+.tl>li:last-child{border-bottom:1px solid rgba(255,255,255,.14)}
+.tl time{font-size:14px;color:#b0bbf7;padding-top:3px}
+.tl h3{font-size:20px}
+.org{color:var(--lime);font-size:15px;margin:4px 0 10px;display:block}
+.tl ul{margin:0;padding-left:18px;color:#d6dcff;font-size:15.5px}
+.tl ul li{padding:2px 0}
+@media(max-width:900px){.rec-g{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.tl>li{grid-template-columns:minmax(0,1fr);gap:6px}}
+
+.mb{background:#ffe3ef;color:#3a0d22}
+.mb .kick{color:#b0336a}
+.mb-top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:end;margin-bottom:48px}
+.mb h2 em{font-style:normal;color:#e0217a}
+.mb-top p{font-size:17.5px;color:#6b2a48}
+.mb-stats{display:flex;gap:36px;flex-wrap:wrap;margin-top:24px}
+.mb-stats div{font-size:13.5px;color:#8a4766;max-width:16ch;line-height:1.35}
+.mb-stats b{display:block;font:800 32px/1.05 Archivo,sans-serif;font-stretch:112%;color:#3a0d22;margin-bottom:4px}
+@media(max-width:860px){.mb-top{grid-template-columns:minmax(0,1fr)}}
+.wall{columns:3 250px;column-gap:18px}
+.pz{break-inside:avoid;margin:0 0 18px;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 18px 40px -26px rgba(58,13,34,.45);transition:transform .2s}
+.pz:hover{transform:translateY(-4px) rotate(-.4deg)}
+.pz img{display:block;width:100%;height:auto}
+.pz figcaption{padding:13px 16px 15px;font-size:13.5px;color:#8a4766;line-height:1.4}
+.pz b{display:block;color:#3a0d22;font-size:15px}
+.reels-h{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin:56px 0 20px}
+.reels-h p{color:#8a4766;font-size:15px}
+.reels{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.reel{flex:0 0 clamp(170px,19vw,222px);scroll-snap-align:start;aspect-ratio:9/16;border-radius:22px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;color:#fff;background:#3a0d22;position:relative;overflow:hidden;transition:transform .2s}
+.reel:hover{transform:translateY(-4px)}
+.reel::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 70% at 30% 0%,rgba(255,79,154,.8),transparent 60%),radial-gradient(90% 60% at 100% 100%,rgba(255,196,77,.55),transparent 60%)}
+.reel:nth-child(2n)::before{background:radial-gradient(120% 70% at 80% 0%,rgba(255,196,77,.7),transparent 60%),radial-gradient(90% 60% at 0% 100%,rgba(255,79,154,.7),transparent 60%)}
+.reel>*{position:relative}
+.reel .n{font:800 44px/1 Archivo,sans-serif;font-stretch:120%}
+.reel .pl{width:54px;height:54px;border-radius:50%;background:#fff;color:#3a0d22;display:grid;place-items:center;align-self:center;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.reel .f{font-size:13.5px;line-height:1.35}
+.reel .f b{display:block;font-size:15px}
+
+.ct{background:var(--lime);color:var(--g)}
+.ct h2{font-size:clamp(42px,7.5vw,100px);font-stretch:118%;letter-spacing:-.035em;line-height:.95;max-width:11ch}
+.ct-g{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(32px,6vw,80px);align-items:end}
+.ct p{font-size:18px;margin:26px 0 34px;max-width:44ch;color:#25348a}
+.b-dark{background:var(--g);color:#fff}
+.chan{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--g)}
+.chan a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px 0;border-bottom:1px solid rgba(29,59,209,.25);text-decoration:none;font-weight:600;font-size:17px}
+.chan a span{font-weight:400;font-size:14px;color:#2f3f99;display:block}
+.chan svg{transition:transform .15s;flex:none}
+.chan a:hover svg{transform:translate(3px,-3px)}
+.em{overflow-wrap:anywhere}
+@media(max-width:860px){.ct-g{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--g);color:#c5cefc;font-size:14px;padding:24px 0}
+footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+
+.why{list-style:none;margin:0;padding:0}
+.why li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px;padding:24px 0;border-top:1px solid var(--line2)}
+.why li:last-child{border-bottom:1px solid var(--line2)}
+.why b{grid-row:1/3;font:800 clamp(30px,3.4vw,42px)/1 Archivo,sans-serif;font-stretch:115%;color:var(--hl);min-width:3.2ch}
+.why h3{font-size:19px}
+.why p{color:var(--hm);font-size:15.5px}
+/* palette layer */
+.nav{background:color-mix(in srgb,var(--hb) 92%,transparent);color:var(--hi);border-bottom:1px solid var(--line2)}
+.nav ul a{color:var(--hm)}.nav ul a:hover{color:var(--hi)}
+.logo i,.nav .cta,.b-lime,.nt i,.soon{background:var(--acc);color:var(--acci)}
+.hero{background:var(--hb);color:var(--hi)}
+.hero::after{background:radial-gradient(closest-side,var(--glow),transparent)}
+.avail,.intro{color:var(--hm)}.intro strong{color:var(--hi)}
+.avail b{background:var(--acc);animation:none}
+.hero h1 span{color:var(--hl)}
+.b-line{color:var(--hi);box-shadow:inset 0 0 0 1.5px var(--line2)}.b-line:hover{box-shadow:inset 0 0 0 1.5px var(--hi)}
+.proof{border-top-color:var(--line2)}.proof div{color:var(--hm)}.proof b{color:var(--hi)}
+.ph{box-shadow:0 40px 70px -28px rgba(40,25,15,.45),0 0 0 1px rgba(0,0,0,.06)}
+.nt{box-shadow:0 16px 36px -14px rgba(40,25,15,.35);border:1px solid var(--line2)}
+.lnk{border-bottom-color:var(--acc)}
+.case-vis{background:var(--vis)}.cap{color:var(--hm)}
+.rec{background:var(--rb);color:var(--hi)}
+.rec .kick,.tools,.tl time,.tl ul{color:var(--hm)}
+.big{color:var(--hi)}.big b,.org{color:var(--hl)}.tools b{color:var(--hi)}
+.tl>li{border-top-color:var(--line2)}.tl>li:last-child{border-bottom-color:var(--line2)}
+.ct{background:var(--cb);color:var(--ci)}
+.ct p,.chan a span{color:var(--ci);opacity:.82}
+.b-dark{background:var(--ci);color:var(--cb)}
+.chan{border-top-color:var(--ci)}.chan a{border-bottom-color:color-mix(in srgb,var(--ci) 28%,transparent)}
+footer{background:var(--hb);color:var(--hm);border-top:1px solid var(--line2)}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+ <div class="w">
+  <a class="logo" href="#top"><i>S</i>Siap Studio</a>
+  <ul><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#record">Why us</a></li><li><a href="#meltie">Design &amp; video</a></li></ul>
+  <a class="btn cta" href="#contact">Get a quote</a>
+ </div>
+</nav>
+
+<header class="hero" id="top">
+ <div class="w hg">
+  <div>
+   <div class="avail"><b></b>A software studio in Selangor, taking new projects</div>
+   <h1>We build apps that make it <span>to the store.</span></h1>
+   <p class="intro">Siap Studio is a team of developers who've spent years building and shipping mobile and web apps for enterprise and government clients. Now we help <strong>small businesses</strong> get their app live, answer customers with a <strong>bilingual chatbot</strong>, and fix the old code nobody wants to touch.</p>
+   <div class="ctas">
+    <a class="btn b-lime" href="#contact" data-wa>Chat on WhatsApp <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="btn b-line" href="#work">See the work</a>
+   </div>
+   <div class="proof">
+    <div><b>3 stores</b>Google Play, App Store and AppGallery</div>
+    <div><b>4 yrs</b>shipping production apps</div>
+    <div><b>7</b>government and GLC rollouts</div>
+   </div>
+  </div>
+  <div class="phones" aria-label="Kopi Kita demo app: menu screen and assistant chat">
+   <div class="ph a"><img src="img/kk-1-menu.webp" alt="Kopi Kita menu with search and category filters" width="300" height="649"></div>
+   <div class="ph b"><img src="img/kk-7-assistant-chat.webp" alt="Kiah, the Kopi Kita assistant, answering a delivery question" width="300" height="649"></div>
+   <div class="nt nt1"><i>BM + EN</i><b>Answers customer questions</b>prices, delivery, halal status</div>
+   <div class="nt nt2"><b>One codebase</b>Android and iOS with Expo</div>
+  </div>
+ </div>
+</header>
+
+<main>
+<section id="services">
+ <div class="w svc-g">
+  <div class="svc-head">
+   <div class="kick">Services</div>
+   <h2>Small jobs, done properly.</h2>
+   <p class="lead">Every job gets a fixed quote, a clear scope, the source code and a short handover note. We reply in English or Bahasa Melayu.</p>
+  </div>
+  <div class="rows" id="rows"></div>
+ </div>
+</section>
+
+<section class="work" id="work">
+ <div class="w">
+  <div class="work-top">
+   <div><div class="kick">Selected work</div><h2>Demo projects</h2></div>
+   <p>Our client apps belong to our employers, so we build public demos that show the same skills, with code you can read.</p>
+  </div>
+  <article class="case">
+   <div class="case-txt">
+    <h3><small>Mobile app with AI FAQ assistant</small>Kopi Kita</h3>
+    <p>An ordering app for a fictional neighbourhood kopitiam. Customers browse the menu, order for pickup or delivery, and track their order. They can also ask Kiah, the built-in assistant, about prices, opening hours, delivery or halal status in Malay or English.</p>
+    <dl class="facts">
+     <div><dt>Stack</dt><dd>Expo SDK 58, React Native, TypeScript, Expo Router</dd></div>
+     <div><dt>Assistant</dt><dd>Works offline, with optional AI answers through a server proxy</dd></div>
+     <div><dt>Features</dt><dd>Search and filters, saved bag, form checks, live order status</dd></div>
+     <div><dt>Security</dt><dd>The API key stays on the server, never in the app</dd></div>
+    </dl>
+    <div class="links">
+     <a class="lnk" href="#" data-ph><span>Try the demo</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+     <a class="lnk" href="#" data-ph><span>Read the code</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    </div>
+   </div>
+   <div class="case-vis">
+    <div class="ph"><img src="img/kk-1-menu.webp" alt="Menu screen" width="300" height="649" loading="lazy"></div>
+    <div class="ph"><img src="img/kk-7-assistant-chat.webp" alt="Assistant chat screen" width="300" height="649" loading="lazy"></div>
+    <div class="ph"><img src="img/kk-5-order-tracking.webp" alt="Order tracking screen with receipt" width="300" height="649" loading="lazy"></div>
+    <span class="cap">Menu, Kiah the assistant, order tracking</span>
+   </div>
+  </article>
+  <div class="side">
+   <div><h3>Landing page template for small businesses</h3><p>A fast, mobile-first page with WhatsApp ordering, a menu or price list and a map. Swap in your logo and colours and it can go live the same day.</p></div>
+   <span class="soon">In progress</span>
+  </div>
+ </div>
+</section>
+
+<section class="rec" id="record">
+ <div class="w rec-g">
+  <div>
+   <div class="kick">Why Siap</div>
+   <h2>Years of real, shipped software.</h2>
+   <p class="big">We've built enterprise and public-sector systems that thousands of staff use every day. Now we bring the same care to <b>small, clearly scoped jobs</b> for local businesses.</p>
+   <div class="tools"><b>Tools we use</b><span id="stk"></span></div>
+  </div>
+  <ul class="why" id="why"></ul>
+ </div>
+</section>
+
+<section class="mb" id="meltie">
+ <div class="w">
+  <div class="mb-top">
+   <div><div class="kick">Design and video</div><h2>We also run the look of <em>The Meltie Bites.</em></h2></div>
+   <div>
+    <p>It's Syahmie's own banana pudding brand. Every poster, product shot and reel is made in-house, from opening night and campus pop-ups to open-order drops.</p>
+    <div class="mb-stats"><div><b>1.5K</b>views on the opening post</div><div><b>3</b>flavours, one brand look</div></div>
+   </div>
+  </div>
+  <div class="wall" id="wall"></div>
+  <div class="reels-h">
+   <h3>Short-form video</h3>
+   <p>Shot and edited in-house. They open on TikTok.</p>
+  </div>
+  <div class="reels" id="reels"></div>
+ </div>
+</section>
+
+<section class="ct" id="contact">
+ <div class="w ct-g">
+  <div>
+   <h2>Got a job in mind?</h2>
+   <p>Tell us what you need and when you need it. We'll reply with a fixed quote, usually within a day. Boleh WhatsApp dalam BM.</p>
+   <a class="btn b-dark" href="#contact" data-wa>Start a WhatsApp chat <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+  <ul class="chan">
+   <li><a href="#contact" data-wa><div>WhatsApp<span>Fastest reply</span></div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M8 7h9v9"/></svg></a></li>
+   <li><a href="mailto:syahmieaiman19@gmail.com"><div class="em">syahmieaiman19@gmail.com<span>Email</span></div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M8 7h9v9"/></svg></a></li>
+   <li><a href="https://www.linkedin.com/in/syahmieaiman"><div>LinkedIn<span>in/syahmieaiman</span></div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M8 7h9v9"/></svg></a></li>
+  </ul>
+ </div>
+</section>
+</main>
+<footer><div class="w"><span>© 2026 Siap Studio</span><span>Bandar Baru Selayang, Selangor · Working with clients anywhere</span></div></footer>
+
+<script>
+{
+const svc=[
+['Mobile apps and store publishing','Android and iOS apps in React Native and Expo, Kotlin or SwiftUI. We can also get a stuck app through Google Play or App Store review.','Best for','shops, startups, side projects'],
+['Bilingual AI chatbots','FAQ and customer-service bots built on your own menu, prices and policies, for your website, app or WhatsApp flow. Malay and English.','Best for','F&B, clinics, tuition centres'],
+['Landing pages and small websites','Fast, mobile-first pages with WhatsApp ordering, a clean layout and copy you can update yourself.','Best for','home businesses, pop-ups'],
+['Fixes for older systems','Bugs, slow queries and small features in PHP, Laravel, Perl CGI, MySQL and jQuery code.','Best for','in-house and legacy systems'],
+['App and website testing','Manual QA and UAT with clear, reproducible bug reports and screenshots.','Best for','pre-launch checks'],
+['Posters, graphics and video','Social posters, menu cards, UI mock-ups in Figma, and short-form reels with cuts, captions and music.','Best for','food and lifestyle brands']];
+document.getElementById('rows').innerHTML=svc.map(([t,d,k,v])=>`<div class="row"><h3>${t}</h3><p>${d.replace(/&/g,'&amp;')}</p><div class="tg"><b>${k}</b>${v.replace(/&/g,'&amp;')}</div></div>`).join('');
+document.getElementById('stk').textContent=['React Native','Expo','Kotlin','SwiftUI','Java','JavaScript','jQuery','PHP','Laravel','Perl','MySQL','REST APIs','OpenAI API','Git','Figma','Play Console','App Store Connect'].join(' · ');
+const why=[['3','App stores shipped to','Google Play, App Store and Huawei AppGallery, including review and compliance.'],['7','Government and GLC rollouts','From UAT and data migration to training staff on site.'],['6','Developers led on one release','We plan, split the work and keep deadlines.'],['2','Languages for clients','Briefs, chats and handover in Bahasa Melayu or English.']];
+document.getElementById('why').innerHTML=why.map(([n,t,d])=>`<li><b>${n}</b><h3>${t}</h3><p>${d}</p></li>`).join('');
+const wall=[['mb-open-tonight','Open tonight','Story poster over a live stall photo'],['mb-pasar-seni','Campus festival pop-up','Illustrated event poster'],['mb-pick-favourite','Pick your favourite','Product shot with hand-lettered labels'],['mb-raya','Last day before Raya','Seasonal promo'],['mb-opening-day','Opening day','Launch carousel, cover slide'],['mb-pudding-goodness','Pudding goodness awaits','Launch carousel, menu slide']];
+document.getElementById('wall').innerHTML=wall.map(([f,t,d])=>`<figure class="pz"><img src="img/${f}.webp" alt="${t}: ${d}" loading="lazy"><figcaption><b>${t}</b>${d}</figcaption></figure>`).join('');
+const reels=['ZSGXwAqHF','ZSGXwSGfF','ZSGXwqV4m','ZSGXwbYd4','ZSGXw92Vw'];
+document.getElementById('reels').innerHTML=reels.map((v,i)=>`<a class="reel" href="https://vt.tiktok.com/${v}/" target="_blank" rel="noopener"><span class="n">0${i+1}</span><span class="pl"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="f"><b>Meltie Bites reel</b>Watch on TikTok</span></a>`).join('');
+const wa='https://wa.me/'+['60','19','269','8013'].join('');
+for(const a of document.querySelectorAll('[data-wa]'))a.href=wa;
+for(const a of document.querySelectorAll('[data-ph]'))a.addEventListener('click',e=>{e.preventDefault();a.querySelector('span').textContent='Link coming soon'});
+}
+</script>
+</body>
+</html>
