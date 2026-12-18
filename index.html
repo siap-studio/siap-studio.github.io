@@ -101,11 +101,22 @@ section{padding:clamp(72px,10vw,128px) 0}
 .case-vis .ph::before{top:12px;height:10px}
 .case-vis .ph:nth-child(2){transform:translateY(-26px)}
 .case-vis .ph:nth-child(1),.case-vis .ph:nth-child(3){transform:translateY(22px)}
+.btn-sm{min-height:44px;padding:0 20px;font-size:15px}
+.case+.case{margin-top:22px}
+.case-rev .case-vis{order:-1}
+.ld-vis{display:block;min-height:500px;padding:0}
+.win{position:absolute;width:78%;background:#fffdf9;border-radius:12px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(40,25,15,.45),0 0 0 1px rgba(42,29,23,.08)}
+.win i{display:block;height:22px;background:#efe5d8;border-bottom:1px solid rgba(42,29,23,.08);background-image:radial-gradient(circle,#d9c6b0 3.5px,transparent 4px),radial-gradient(circle,#d9c6b0 3.5px,transparent 4px),radial-gradient(circle,#d9c6b0 3.5px,transparent 4px);background-size:14px 22px;background-repeat:no-repeat;background-position:10px 0,24px 0,38px 0}
+.win img{display:block;width:100%;height:auto}
+.win.w1{left:6%;top:9%}
+.win.w2{left:16%;top:34%;z-index:2}
+.ld-vis .ph{position:absolute;right:5%;bottom:7%;width:min(24%,150px);z-index:3;transform:none!important}
 .cap{position:absolute;left:22px;bottom:18px;color:#c5cefc;font-size:13px}
 .side{margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;background:var(--bg);border-radius:22px;padding:24px clamp(22px,3vw,36px)}
 .side p{color:var(--mute);margin-top:6px}
 .soon{font-size:13px;font-weight:600;background:var(--lime);color:var(--g);border-radius:999px;padding:6px 14px;white-space:nowrap}
 @media(max-width:900px){.case{grid-template-columns:minmax(0,1fr)}.case-vis{min-height:400px;order:-1}}
+@media(max-width:900px){.ld-vis{min-height:clamp(330px,92vw,480px)}.win{width:76%}.win.w1{top:7%}.win.w2{top:27%}.ld-vis .ph{width:24%;bottom:6%;right:4%}.ld-vis .cap{display:none}}
 @media(max-width:560px){.side{grid-template-columns:minmax(0,1fr)}.side .soon{justify-self:start}.facts{grid-template-columns:minmax(0,1fr)}}
 
 .rec{background:var(--g3);color:#fff}
@@ -266,6 +277,7 @@ footer{background:var(--hb);color:var(--hm);border-top:1px solid var(--line2)}
      <div><dt>Security</dt><dd>The API key stays on the server, never in the app</dd></div>
     </dl>
     <div class="links">
+     <a class="btn b-lime btn-sm" href="https://siap-studio.github.io/kopi-kita/" target="_blank" rel="noopener">Try the live demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
      <a class="lnk" href="https://github.com/siap-studio/kopi-kita" target="_blank" rel="noopener"><span>Read the code on GitHub</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
     </div>
    </div>
@@ -274,6 +286,27 @@ footer{background:var(--hb);color:var(--hm);border-top:1px solid var(--line2)}
     <div class="ph"><img src="img/kk-7-assistant-chat.webp" alt="Assistant chat screen" width="300" height="649" loading="lazy"></div>
     <div class="ph"><img src="img/kk-5-order-tracking.webp" alt="Order tracking screen with receipt" width="300" height="649" loading="lazy"></div>
     <span class="cap">Menu, Kiah the assistant, order tracking</span>
+   </div>
+  </article>
+  <article class="case case-rev">
+   <div class="case-txt">
+    <h3><small>Web app with business rules and tests</small>LeaveDesk</h3>
+    <p>A leave request and approval system for a fictional company. Staff apply for leave and see exactly which days count. Managers approve or decline with clash warnings when teammates are already away, and balances update on their own.</p>
+    <dl class="facts">
+     <div><dt>Stack</dt><dd>Laravel 13, PHP 8.3, Blade, SQLite or MySQL</dd></div>
+     <div><dt>Roles</dt><dd>Employee, manager and admin, each with their own views</dd></div>
+     <div><dt>Rules</dt><dd>Working days, half days, notice periods, no double booking</dd></div>
+     <div><dt>Quality</dt><dd>19 automated tests run on every change</dd></div>
+    </dl>
+    <div class="links">
+     <a class="lnk" href="https://github.com/siap-studio/leave-desk" target="_blank" rel="noopener"><span>Read the code on GitHub</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    </div>
+   </div>
+   <div class="case-vis ld-vis">
+    <div class="win w1"><i></i><img src="img/ld-dashboard.webp" alt="LeaveDesk dashboard with leave balance cards" width="1000" height="630" loading="lazy"></div>
+    <div class="win w2"><i></i><img src="img/ld-approvals.webp" alt="Manager approval queue with clash warnings" width="1000" height="630" loading="lazy"></div>
+    <div class="ph"><img src="img/ld-mobile.webp" alt="LeaveDesk dashboard on a phone" width="300" height="649" loading="lazy"></div>
+    <span class="cap">Dashboard, approval queue, mobile view</span>
    </div>
   </article>
   <div class="side">
